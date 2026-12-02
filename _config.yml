@@ -1,8 +1,8 @@
 # Site settings
 title: "Tiqit"
 description: "Tiqit"
-# url: "https://giacomofonta.github.io"
-# baseurl: "/tiqit27"
+url: "https://giacomofonta.github.io"
+baseurl: "/tiqit27"
 locale: "it"
 
 # Build settings
