@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0"/>
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <link rel="shortcut icon" type="image/x-icon" href="http://localhost:4000/img/favicon-black.png">
+    <title>TIQIT - Speakers</title>
+
+
+<!-- og -->
+    <meta property="og:title" content="Speakers">
+<meta property="og:type" content="website">
+<meta property="og:url" content="http://localhost:4000/speakers/">
+
+
+<meta property="og:site_name" content="Tiqit">
+<meta property="og:locale" content="it">
+
+<meta property="fb:admins" content=""> <!-- editable in config.yml -->
+<meta property="fb:app_id" content="">
+
+
+
+
+
+
+
+<!-- CSS  -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet prefetch" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css">
+    <link href="http://localhost:4000/css/main.css" type="text/css" rel="stylesheet" media="screen"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+  <body>
+      
+        <div class="navbar-fixed fixed-top">
+          <nav class="custom1" role="navigation">
+            <div class="nav-wrapper container">
+                <a href="#" data-target="nav-mobile" class="button-collapse hide-on-large-only sidenav-trigger"><i class="material-icons">menu</i></a>
+                <a id="logo-container" href="http://localhost:4000" class="brand-logo">TIQIT</a>
+                  <ul class="right hide-on-med-and-down nav-links">
+   <li><a href="/" class="">Home</a></li>
+   <li><a href="/registration" class="">Registration</a></li>
+   <li><a href="/programme" class="">Programme</a></li>
+   <!-- <li><a href="/speakers" class="active">Speakers</a></li> -->
+   <li><a href="/committee" class="">About us</a></li>
+   <li><a href="/facilities" class="">Facilities</a></li>
+   <li><a href="/partners" class="">Partners</a></li>
+   <li><a href="https://www.ai-sf.it" target="_blank"><i class="material-icons left">public</i>AISF</a></li>
+</ul>
+
+            </div>
+          </nav>
+        </div>
+      <style>
+
+#nav-mobile li {
+  margin-bottom: 10px; /* spazio tra ogni voce del menu */
+}
+#nav-mobile .logo-item {
+  margin-bottom: 100px; /* spazio tra logo e le voci menu */
+  margin-left: 30px;
+}
+
+</style>
+
+<ul id="nav-mobile" class="sidenav">
+    <li class="logo-item"><a id="mobile-logo-container" href="http://localhost:4000"><object id="front-page-logo" type="image/png" style="margin-top:20px; width:150px" data="http://localhost:4000/img/logo-black.png">Your browser does not support PNG</object></a></li>
+    
+        
+        <li><a
+           
+              href="http://localhost:4000/"
+           
+           >
+          Home
+        </a></li>
+        
+    
+        
+        <li><a
+           
+              href="http://localhost:4000/registration"
+           
+           >
+          Registration
+        </a></li>
+        
+    
+        
+        <li><a
+           
+              href="http://localhost:4000/programme"
+           
+           >
+          Programme
+        </a></li>
+        
+    
+        
+        <li><a
+           
+              href="http://localhost:4000/committee"
+           
+           >
+          About us
+        </a></li>
+        
+    
+        
+        <li><a
+           
+              href="http://localhost:4000/facilities"
+           
+           >
+          Facilities
+        </a></li>
+        
+    
+        
+        <li><a
+           
+              href="http://localhost:4000/partners"
+           
+           >
+          Partners
+        </a></li>
+        
+    
+        
+        <li><a
+           
+              href="http://localhost:4000/https://www.ai-sf.it"
+           
+           >
+          AISF
+        </a></li>
+        
+    
+</ul>
+
+
+
+        <div class="container">
+    <div class="post">
+
+      <header class="post-header">
+        <h1 class="post-title">Speakers</h1>
+      </header>
+      <article class="post-content">
+
+      </article>
+      <style>
+/* ------ GRID SPEAKERS ------ */
+.speaker-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-content: center;
+  justify-items: center;
+  margin: 0 auto;
+}
+.speaker-grid-container h2 {
+  text-align:center;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+/* Forza 4 colonne su desktop largo */
+@media (min-width: 771px) {
+  .speaker-grid {
+    gap: 15px;
+    max-width: calc(4 * 220px + 3 * 15px); /* 4 card + 3 gap */
+  }
+
+  .speaker-card {
+    flex: 0 0 220px;           /* larghezza fissa */
+    max-width: 220px;
+  }
+}
+
+/* ------ CARD ------ */
+.speaker-card {
+  width: 220px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  background-color: #fff;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); */
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.speaker-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.speaker-card img {
+  width: 185px; 
+  height: 185px;
+  object-fit: cover;
+  border-radius: 8%;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+/* ------ CARD TEXT ------ */
+.speaker-area {
+  color: #199b3c;
+  font-size: 1.1rem;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.speaker-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 10px;
+}
+
+.speaker-desc {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  display: none;
+}
+
+
+/* ------ ANIMAZIONE ON SCROLL ------ */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Wrapper che esce dal container globale */
+.fullwidth-wrapper {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* TABLET */
+@media (max-width: 770px) { 
+
+    .speaker-grid {
+    gap: 15px;
+    max-width: calc(3 * 170px + 2 * 15px);
+  }
+
+  .speaker-card {
+    flex: 0 0 170px;
+    max-width: 170px;
+  }
+
+  .speaker-card img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .speaker-name {
+    font-size: 1.1rem;
+  }
+
+  .speaker-area {
+    font-size: 1rem;
+  }
+
+  .speaker-desc {
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+}
+
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    .speaker-grid {
+    gap: 15px;
+
+    max-width: calc(2 * 160px + 1 * 15px);
+  }
+
+  .speaker-card {
+    flex: 0 0 160px;
+    max-width: 160px;
+    padding: 12px;
+  }
+
+  .speaker-card img {
+    width: 134px;
+    height: 134px;
+    border-radius: 10%;
+  }
+
+  .speaker-name {
+    font-size: 1.1rem;
+  }
+
+  .speaker-area {
+    font-size: 0.9rem;
+  }
+
+  .speaker-desc {
+    font-size: 0.8rem;
+    line-height: 1.25;
+  }
+}
+
+
+
+/* ------ POPUP OVERLAY ------ */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(2px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  padding: 20px;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.popup-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+
+/* ------ POPUP CARD ------ */
+.popup-card {
+  background: #fff;
+  border-radius: 25px;
+  max-width: 620px;
+  padding: 35px;
+  text-align: center;
+  position: relative;
+
+  transform: scale(0.9);
+  opacity: 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.popup-card.open {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.popup-card.closing {
+  transform: scale(0.9);
+  opacity: 0;
+}
+
+
+.popup-card img {
+  width: 200px;
+  height: 200px;
+  border-radius: 10%;
+  object-fit: cover;
+}
+
+#popup-desc {
+text-align: justify;
+}
+
+.popup-card h3 {
+  font-size: 1.9rem;
+  font-weight: 500;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.popup-card #popup-area {
+  color: #199b3c;
+  font-weight: 500;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+
+/* ------ CLOSE BUTTON ------ */
+/* Rimuove ogni highlight, box, background o bordo in TUTTI gli stati */
+.popup-close,
+.popup-close:focus,
+.popup-close:active,
+.popup-close:hover,
+.popup-close:focus-visible {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  -moz-box-shadow: none !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+}
+/* Anche su mobile */
+.popup-close {
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+.popup-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.close-icon {
+  width: 35px !important;
+  height: 35px !important;
+  filter: invert(60%); /* grigio */
+  transition: filter 0.2s ease;
+}
+
+
+
+.popup-close:hover .close-icon {
+  filter: brightness(0) saturate(100%) invert(21%) sepia(96%) saturate(2876%) hue-rotate(355deg) brightness(102%) contrast(110%);
+  /* → rosso */
+}
+
+.popup-close:active .close-icon {
+  transform: scale(0.9);
+}
+
+</style>
+
+
+    <!-- Sezione Speakers -->
+
+<h6 style="text-align: center;">Meet our speakers, experts in their respective fields of research who will share their expertise at TIQIT 2027.</h6>
+
+<div class="fullwidth-wrapper">
+    <div class="speaker-grid-container">
+        
+        
+            <h2 class="animate-on-scroll">Innsbruck</h2>
+            <section class="speaker-grid">
+            
+                <div class="speaker-card animate-on-scroll"  id="grimm" >
+                    <img src="http://localhost:4000/img/speakers/speaker1.jpg" alt="Univ.-Prof. Dr. Rudolf Grimm">
+                    <h3 class="speaker-name">Univ.-Prof. Dr. Rudolf Grimm</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">Esperto in teorie delle stringhe e gravità quantistica, il Prof. Rossi ha pubblicato numerosi articoli di punta nel settore.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="bisset" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Ass.-Prof. Dr. Russell Bisset">
+                    <h3 class="speaker-name">Ass.-Prof. Dr. Russell Bisset</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="ferlaino" >
+                    <img src="http://localhost:4000/img/speakers/speaker3.jpg" alt="Univ.-Prof. Dr. Francesca Ferlaino">
+                    <h3 class="speaker-name">Univ.-Prof. Dr. Francesca Ferlaino</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">Con un background in astrofisica sperimentale, il Prof. Verdi ha guidato progetti internazionali di osservazione cosmica.Con un background in astrofisica sperimentale, il Prof. Verdi ha guidato progetti internazionali di osservazione cosmica. Con un background in astrofisica sperimentale, il Prof. Verdi ha guidato progetti internazionali di osservazione cosmica. Con un background in astrofisica sperimentale, il Prof. Verdi ha guidato progetti internazionali di osservazione cosmica. Con un background in astrofisica sperimentale, il Prof. Verdi ha guidato progetti internazionali di osservazione cosmica.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="baroni" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Dr. Cosetta Baroni">
+                    <h3 class="speaker-name">Dr. Cosetta Baroni</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="roos" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Ass.-Prof. Dr. Christian Roos">
+                    <h3 class="speaker-name">Ass.-Prof. Dr. Christian Roos</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="kirchmair" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Univ.-Prof. Dr. Gerhard Kirchmair">
+                    <h3 class="speaker-name">Univ.-Prof. Dr. Gerhard Kirchmair</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="bernien" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Ass.-Prof. Dr. Hannes Bernien">
+                    <h3 class="speaker-name">Ass.-Prof. Dr. Hannes Bernien</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="pichler" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Univ.-Prof. Hannes Pichler PhD">
+                    <h3 class="speaker-name">Univ.-Prof. Hannes Pichler PhD</h3>
+                    <p class="speaker-area"></p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+            </section>
+        
+            <h2 class="animate-on-scroll">Trento</h2>
+            <section class="speaker-grid">
+            
+                <div class="speaker-card animate-on-scroll"  id="recati" >
+                    <img src="http://localhost:4000/img/speakers/speaker1.jpg" alt="Dr. Alessio Recati">
+                    <h3 class="speaker-name">Dr. Alessio Recati</h3>
+                    <p class="speaker-area">CNR-INO</p>
+                    <p class="speaker-desc">Esperto in teorie delle stringhe e gravità quantistica, il Prof. Rossi ha pubblicato numerosi articoli di punta nel settore.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="carusotto" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Dr. Iacopo Carusotto">
+                    <h3 class="speaker-name">Dr. Iacopo Carusotto</h3>
+                    <p class="speaker-area">CNR-INO</p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="azzini" >
+                    <img src="http://localhost:4000/img/speakers/speaker3.jpg" alt="Prof. Stefano Azzini">
+                    <h3 class="speaker-name">Prof. Stefano Azzini</h3>
+                    <p class="speaker-area">Quantum Optics & Photonics</p>
+                    <p class="speaker-desc">Con un background in astrofisica sperimentale, il Prof. Verdi ha guidato progetti internazionali di osservazione cosmica.</p>
+                </div>
+            
+                <div class="speaker-card animate-on-scroll"  id="baldazzi" >
+                    <img src="http://localhost:4000/img/speakers/speaker2.jpg" alt="Dr. Alessio Baldazzi">
+                    <h3 class="speaker-name">Dr. Alessio Baldazzi</h3>
+                    <p class="speaker-area">Quantum Optics & Photonics</p>
+                    <p class="speaker-desc">La Dott.ssa Bianchi si occupa di innovazioni tecnologiche e applicazioni della fisica in ambito industriale e medicale.</p>
+                </div>
+            
+            </section>
+        
+        <br>
+  </div>
+
+
+    <!-- POPUP -->
+    <div id="popup-overlay" class="popup-overlay">
+        <div class="popup-card">
+            <button class="popup-close">
+                <img src="http://localhost:4000/img/icons/close-icon.svg" alt="close" class="close-icon">
+            </button>
+            <img id="popup-img" src="" alt="">
+            <h3 id="popup-name"></h3>
+            <p id="popup-area"></p>
+            <p id="popup-desc"></p>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".speaker-card");
+  const overlay = document.getElementById("popup-overlay");
+
+  const popupImg  = document.getElementById("popup-img");
+  const popupName = document.getElementById("popup-name");
+  const popupArea = document.getElementById("popup-area");
+  const popupDesc = document.getElementById("popup-desc");
+
+  const closeBtn = document.querySelector(".popup-close");
+  const popupCard = document.querySelector(".popup-card");
+
+  // funzione per aprire il popup
+  function openPopup(card) {
+    const id = card.id || "";
+    const img   = card.querySelector("img").src;
+    const name  = card.querySelector(".speaker-name")?.innerText || "";
+    const area  = card.querySelector(".speaker-area")?.innerText || "";
+    const desc  = card.querySelector(".speaker-desc")?.innerText || "—";
+
+    popupImg.src = img;
+    popupName.textContent = name;
+    popupArea.textContent = area;
+    popupDesc.textContent = desc;
+
+    popupCard.classList.remove("closing");
+    void popupCard.offsetWidth;
+    popupCard.classList.add("open");
+
+    overlay.classList.add("active");
+    document.body.style.overflow = "hidden";
+
+    // Aggiorna l'hash senza ricaricare la pagina
+    if (id) history.replaceState(null, "", `#${id}`);
+  }
+
+  // funzione per chiudere il popup
+  function closePopup() {
+    popupCard.classList.remove("open");
+    popupCard.classList.add("closing");
+    overlay.classList.remove("active");
+
+    setTimeout(() => {
+      popupCard.classList.remove("closing");
+      document.body.style.overflow = "auto";
+    }, 250);
+
+    // Rimuove l'hash dall'URL senza ricaricare
+    history.replaceState(null, "", window.location.pathname);
+  }
+
+  // aggiungi evento click a tutte le card
+  cards.forEach(card => {
+    card.addEventListener("click", () => openPopup(card));
+  });
+
+  closeBtn.addEventListener("click", closePopup);
+  overlay.addEventListener("click", (e) => {
+    if (e.target === overlay) closePopup();
+  });
+
+  // ----- APERTURA AUTOMATICA SE HASH PRESENTE -----
+  function checkHash() {
+    const hash = window.location.hash;
+    if (hash) {
+      const targetCard = document.querySelector(hash);
+      if (targetCard) {
+
+        // scroll preciso con offset
+        const yOffset = -80; // regola questo valore
+        const y = targetCard.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+        window.scrollTo({
+          top: y,
+          behavior: "smooth"
+        });
+
+        // apri il popup DOPO lo scroll
+        setTimeout(() => {
+          openPopup(targetCard);
+        }, 350); // tempo coerente con lo smooth scroll
+      }
+    } else {
+      if (popupCard.classList.contains("open")) closePopup();
+    }
+  }
+
+  // controlla l'hash al caricamento
+  checkHash();
+
+  // ascolta cambi di hash senza ricaricare la pagina
+  window.addEventListener("hashchange", checkHash);
+});
+
+
+</script>
+
+    </div>
+</div>
+
+    <footer class="page-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col l7 m7 s12"> 
+        <h4 class="white-text">TIQIT 2027</h4>
+        <p class="grey-text text-lighten-4">The Trento to Innsbruck Quantum Information Tour is an international event organised by AISF Trento, Spettro di Povo and IQOQI in collaboration with the University of Trento, Free University of Bozen-Bolzano and the University of Innsbruck. It's a 1-week school taking place between Trento, Bozen-Bolzano and Innsbruck, focused on the most recent research in quantum sciences.</p>
+      </div>
+      <div class="col l2 m3 s6">
+        <h5 class="white-text">Contacts</h5>
+        <ul class="footer-links">
+        
+          <li>
+            <a class="white-text footer-link" href="mailto:tiqit@ai-sf.it">
+              <img src="http://localhost:4000/img/icons/email.png" alt="TIQIT icon" class="footer-icon">
+              <span>TIQIT</span>
+            </a>
+          </li>
+        
+          <li>
+            <a class="white-text footer-link" href="mailto:esecutivo@ai-sf.it">
+              <img src="http://localhost:4000/img/icons/email.png" alt="AISF icon" class="footer-icon">
+              <span>AISF</span>
+            </a>
+          </li>
+        
+          <li>
+            <a class="white-text footer-link" href="mailto:trento@ai-sf.it">
+              <img src="http://localhost:4000/img/icons/email.png" alt="AISF Trento icon" class="footer-icon">
+              <span>AISF Trento</span>
+            </a>
+          </li>
+        
+          <li>
+            <a class="white-text footer-link" href="mailto:michele.tognoni@ai-sf.it">
+              <img src="http://localhost:4000/img/icons/email.png" alt="Contact person icon" class="footer-icon">
+              <span>Contact person</span>
+            </a>
+          </li>
+        
+        </ul>
+      </div>
+      <div class="col l2 m2 s6">
+        <h5 class="white-text">Follow us</h5>
+        <ul class="footer-links">
+          
+          <li>
+            <a class="white-text footer-link" href="https://instagram.com/tiqit.27/" target="_blank">
+              <img src="http://localhost:4000/img/icons/ig-logo-white.png" alt="TIQIT.27 icon" class="footer-icon">
+              <span>TIQIT.27</span>
+            </a>
+          </li>
+          
+          <li>
+            <a class="white-text footer-link" href="https://instagram.com/aisftrento/" target="_blank">
+              <img src="http://localhost:4000/img/icons/ig-logo-white.png" alt="AISF Trento icon" class="footer-icon">
+              <span>AISF Trento</span>
+            </a>
+          </li>
+          
+          <li>
+            <a class="white-text footer-link" href="https://instagram.com/aisf_fisica/" target="_blank">
+              <img src="http://localhost:4000/img/icons/ig-logo-white.png" alt="AISF icon" class="footer-icon">
+              <span>AISF</span>
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <div class="container">
+      Built with <a class="white-text" href="https://jekyllrb.com/" target="_blank">Jekyll</a> and <a class="white-text" href="https://materializecss.com/" target="_blank">MaterializeCSS</a> by
+      
+        <a style="color: #00b834" href="https://github.com/giacomofonta">Giacomo Fontanive</a>.
+      
+    </div>
+  </div>
+</footer>
+
+  </body>
+  
+<script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-2.2.4.js"></script>
+<script src="http://localhost:4000/js/materialize.min.js"></script>
+<script src="http://localhost:4000/js/init.js"></script>
+<script src="http://localhost:4000/js/animateOnScroll.js"></script>
+
+<script src="http://localhost:4000/js/nav-indicator.js"></script>
+</html>

@@ -1,0 +1,687 @@
+img .fullwidth { /* non funziona, perché? */
+    width: 100%;
+}
+
+.chip {
+  display: inline-block;
+  height: 32px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 32px;
+  padding: 0 12px;
+  border-radius: 40px;
+  background-color: #e4e4e4;
+}
+
+ul.dashed{
+    margin-top: -10px;
+}
+ul.dashed > li{
+    padding-left: 15px !important;
+    text-indent: -5px;
+}
+
+ul.dashed > li:before{
+    content: "-";
+    width: 10px;
+    margin-left: -5px;
+    display: inline-block;
+}
+.tabs .indicator{
+    background-color: $color-type2 !important;
+}
+.tabs .tab a:hover, .tabs .tab a.active{
+    background-color: $color-type2-light !important;
+}
+
+.card-action.links{
+    text-align: right;
+}
+
+.collapsible-header > .row{
+    flex:auto;
+    margin:0px;
+}
+
+.card .collapsible{
+    box-shadow: none;
+    border-left: none;
+    border-right: none;
+}
+
+.card .collapsible .collapsible-header{
+    padding-left:0px;
+    padding-right:0px;
+}
+
+.card .collapsible .collapsible-header .row div.col:first-of-type{
+    padding-left:0px;
+    text-align: center;
+}
+
+.card .collapsible .collapsible-header .row div.col:last-of-type{
+    padding-right:0px;
+}
+
+.collapsible-header i:not(.material-icons){
+    width: auto;
+    font-size: inherit;
+    display: inline;
+    text-align: inherit;
+}
+
+.card-action.links a{
+    display: inline-flex;
+    vertical-align: baseline;
+}
+
+.card-action.links i.material-icons{
+    margin-right: 6px;
+}
+
+.card-action.links i.fa-brands {
+    font-size: 24px;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.card-title-custom{
+    font-size: 18pt !important;
+    font-weight: 500 !important;
+    margin-bottom: 1em;
+    text-align: left !important;
+    line-height: auto !important;
+    display: inline-block;
+}
+
+.card-title-custom.activator,
+.card-title-custom.closer{
+    display:flex !important;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.card-title-custom.closer i.material-icons{
+    margin-top: 4px;
+}
+.card.zoom-image .card-image img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+#gradient-nav{
+    position:absolute;
+    top: 0px;
+    bottom: 0;
+    left: 0px;
+    right: 0px;
+    z-index: 990;
+    //background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 20%, rgba(0,0,0,0) 99%);
+    background: rgba(0,0,0, 0.4);
+
+}
+ #chevron-banner{
+     position: absolute;
+     bottom: 20px;
+     right: 40px;
+     color: white;
+     z-index:999;
+     cursor: pointer
+ }
+ #chevron-banner i{
+      font-size: 60px;
+}
+
+ #banner-description{
+     position:absolute;
+     z-index: 999;
+     left:0;
+     right:0;
+     top: 20%;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     color:white;
+     text-transform: uppercase;
+     font-weight: 300;
+     font-size: 16pt;
+}
+
+
+#banner-description img{
+    margin-bottom: 1em;
+    height: 250px;
+}
+
+#banner-description div{
+    text-align: center;
+}
+
+.slider{
+    z-index: 50;
+}
+.slider .indicators{
+    z-index: 999 !important;
+}
+.schedule-day{
+    font-size:16pt;
+margin: 1.0933333333rem 0 0.656rem 0;
+}
+.schedule-day i.material-icons{
+    font-size:20pt;
+    margin-right: 5px;
+}
+
+//sets color for font-awesome icons
+.fa {
+    color: $secondary-color
+}
+
+.carousel {
+    height: 500px;
+    .carousel-item {
+	width: 500px;
+	img {
+	    width:100%;
+	}
+    }
+}
+
+@import "custom_c/events";
+@import "custom_c/article";
+
+#index-top-logo {
+width: 100%;
+padding: 20px 0 0 0;
+}
+
+#regform{
+    width: 100%;
+    height: 720px;
+}
+
+.card.custom .card-image{
+    height: 200px;
+    overflow: hidden;
+}
+
+.left-padding{
+    padding-left: 4em !important;
+    text-indent: -0.3em;
+}
+
+.left-padding:before{
+    content: "-";
+    width: 1em;
+    margin-left: -0.7em;
+    display: inline-block;
+}
+
+#overlay{
+    @extend .black;
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    opacity:0.5;
+    z-index: 60;
+    display: none;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.italic {
+    font-style: italic;
+}
+#index-page h2 { font-size: $h5-fontsize; line-height: 110%; margin: ($h5-fontsize / 2) 0 ($h5-fontsize / 2.5) 0;}
+
+#index-page h3 { font-size: $h4-fontsize; line-height: 110%; margin: ($h4-fontsize / 2) 0 ($h4-fontsize / 2.5) 0;}
+
+#index-page h4 { font-size: $h3-fontsize; line-height: 110%; margin: ($h3-fontsize / 2) 0 ($h3-fontsize / 2.5) 0;}
+
+#foto-eventi { font-size: $h5-fontsize; line-height: 110%; margin: ($h5-fontsize / 2) 0 ($h5-fontsize / 2.5) 0;}
+
+#index-collection-eventi span { font-size: $h5-fontsize; line-height: 110%; margin: ($h5-fontsize / 2) 0 ($h5-fontsize / 2.5) 0;}
+
+
+// Redesign delle CARDS
+
+// Variabili rapide
+$card-radius: 30px;
+$card-reveal-max-h: 120vh; // modifica se vuoi più/meno spazio
+
+.card.custom {
+  border-radius: $card-radius;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+
+//   &:hover {
+//     transform: translateY(-4px);
+//     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+//   }
+
+  .card-image {
+    img {
+      border-top-left-radius: $card-radius;
+      border-top-right-radius: $card-radius;
+      object-fit: cover;
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .card-action {
+    border-top: none;
+    text-align: center;
+    padding-top: 0.25rem;
+    // padding-bottom: 0.75rem;
+    margin-top: 0;
+
+    a {
+      margin: 0 20px;
+      font-weight: 500;
+    }
+  }
+
+  // ===== card-reveal: rendiamo scrollabile il contenuto lungo =====
+  .card-reveal {
+    // Materialize imposta spesso position:absolute; manteniamolo ma limitiamo l'altezza
+    max-height: $card-reveal-max-h;
+    overflow: hidden;            // nasconde ciò che eccede, lo scroll lo gestiamo nel <p>
+    display: flex;
+    flex-direction: column;
+    border-radius: $card-radius;
+    -webkit-overflow-scrolling: touch; // scroll fluido su iOS
+    z-index: 3;
+    
+
+    // titolo (rimane in cima)
+    .card-title {
+      font-weight: 600;
+      flex: 0 0 auto; // non si contrae
+      padding-bottom: 0.5rem;
+      margin-bottom: 0;
+    }
+
+    // paragrafo con overflow: sarà l'unica area che scrolla
+    p {
+      flex: 1 1 auto;
+      overflow-y: auto;
+      margin-top: 0.5rem;
+      padding-right: 0.5rem; // spazio per la scrollbar
+      -webkit-overflow-scrolling: touch;
+
+      // optional: scrollbar sottile e discreta
+      &::-webkit-scrollbar {
+        width: 6px;
+      }
+      &::-webkit-scrollbar-thumb {
+        background: rgba(0, 0, 0, 0.12);
+        border-radius: 3px;
+      }
+      &::-webkit-scrollbar-thumb:hover {
+        background: rgba(0, 0, 0, 0.2);
+      }
+    }
+  }
+}
+
+
+// Fix per la sottile riga visibile sul bordo destro delle card
+.card.custom {
+  position: relative; // necessario per ancorare il pseudo-elemento
+  
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 1px;
+    height: 100%;
+    background-color: #fff; // stesso colore di sfondo della card
+    z-index: 3; // sopra l’immagine, sotto il contenuto
+    pointer-events: none;
+  }
+
+  // Evita micro-sbordature durante il rendering GPU
+  .card-reveal,
+  .card-image img {
+    backface-visibility: hidden;
+    transform: translateZ(0);
+  }
+
+  // In caso di scaling subpixel, forza la larghezza precisa
+  .card-reveal {
+    width: calc(100% + 0.5px); // copre eventuale micro-gap destro
+    left: 0;
+  }
+}
+
+
+
+// ========================================
+// PARTNERS
+// ========================================
+
+.partners-grid {
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 2rem 2rem;
+
+  margin: 3rem auto;
+  width: 100%;
+  max-width: 1100px;
+}
+
+// Desktop: 4 loghi per riga
+.partners-grid > .partner-wrapper {
+  flex: 0 0 calc(25% - 2.25rem);
+  max-width: calc(25% - 2.25rem);
+}
+
+
+// Singolo logo
+
+.partner-wrapper {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  min-width: 0;
+
+  text-align: center;
+
+  padding: 0rem;
+}
+
+
+// Link del logo
+
+.partner-wrapper a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+}
+
+
+// Immagine
+
+.partner-logo {
+  display: block;
+
+  max-width: 100%;
+  max-height: 120px;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+
+  transition: transform 0.2s ease-in-out;
+}
+img.responsive-img,
+video.responsive-video {
+  max-width: 100%;
+  height: 84px;
+}
+
+
+// Effetto hover
+
+.partner-logo:hover {
+  transform: scale(1.05);
+}
+
+
+// Etichetta sopra il logo
+
+.partner-label {
+  position: absolute;
+
+  top: -1rem;
+  left: 60%;
+
+  transform: translateX(-50%);
+
+  font-size: 1.3rem;
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: 0.5px;
+
+  white-space: nowrap;
+}
+
+
+// Testo intermedio
+
+.partners-description {
+  font-size: 20px;
+  text-align: center;
+
+  max-width: 900px;
+
+  margin: 2rem auto 3rem;
+  padding: 0 1rem;
+}
+
+
+// ========================================
+// TABLET
+// ========================================
+
+@media (min-width: 601px) and (max-width: 992px) {
+
+  .partners-grid {
+    gap: 2rem 3rem;
+    margin: 2rem auto;
+  }
+
+  .partner-logo {
+    max-height: 100px;
+  }
+
+  .partner-label {
+    font-size: 1rem;
+    top: -1rem;
+    left: 60%;
+  }
+
+}
+
+
+// ========================================
+// MOBILE
+// ========================================
+
+
+@media (max-width: 600px) {
+
+  .partners-grid {
+    gap: 1rem;
+    margin: 2rem auto;
+  }
+
+  .partners-grid > .partner-wrapper {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .partner-wrapper {
+    padding: 0.5rem;
+  }
+
+  .partner-logo {
+    max-height: 80px;
+  }
+
+  .partner-label {
+    font-size: 1.2rem;
+    top: -0.3rem;
+    left: 57%;
+
+  }
+
+  .partners-description {
+    font-size: 18px;
+    margin: 2rem auto;
+  }
+
+}
+
+
+
+/* Forza i link nella card-action sulla stessa riga */
+.card-action.links {
+    display: flex;
+    justify-content: center;  /* centrati */
+    gap: 10px;                /* distanza standard */
+    flex-wrap: nowrap;        /* impedisce di andare a capo */
+}
+
+/* Riduzione spazio tra link delle card */
+
+/* --- range: 1250px → 1040px --- */
+@media (max-width: 1250px) and (min-width: 1040px) {
+  .card-action.links {
+      gap: 12px !important;
+  }
+  .card-action.links a {
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+  }
+}
+/* --- range: 1040px → 920px --- */
+@media (max-width: 1040px) and (min-width: 920px) {
+  .card-action.links {
+    gap: 12px !important;
+  }
+    .card-action.links a {
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+  }
+}
+
+/* --- range: 920px → 600px --- */
+@media (max-width: 920px) and (min-width: 601px) {
+  .card-action.links {
+    gap: 25px !important;
+  }
+  .card-action.links a {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* --- range: 420px → 100px --- */
+@media (max-width: 420px) and (min-width: 101px) {
+  .card-action.links {
+    gap: 45px !important;
+  }
+  .card-action.links a {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
+
+/* a causa di iqoqi che ha il nome lungo, solo su finestre non grandi riduci spazio bianco tra titolo e bottoni */
+@media (max-width: 1420px) and (min-width: 101px) {
+  .card.custom .card-content {
+    margin-bottom: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+  }
+}
+
+
+
+
+
+//  .card.custom .card-reveal {
+//     position: absolute;   // Materialize lo richiede
+//     top: 0;
+//     left: 0;
+//     width: 100%;
+//     height: 100%;         // IMPORTANTE: serve per definire lo spazio scrollabile
+//     padding: 1.2rem;}
+
+// /* Solo il contenuto scorre */
+// .card.custom .card-reveal p {
+//     flex: 1 1 auto;
+//     overflow-y: auto;     // rende scrollabile il testo
+//     margin: 0;
+//     padding-right: 8px;   // spazio per scrollbar
+// }
+
+// /* Scrollbar (opzionale) */
+// .card.custom .card-reveal p::-webkit-scrollbar {
+//     width: 6px;
+// }
+// .card.custom .card-reveal p::-webkit-scrollbar-thumb {
+//     background: rgba(0,0,0,0.2);
+//     border-radius: 3px;
+// }
+
+
+
+
+/* ORGANIZZATORI */
+.logos-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5rem;       /* spazio uniforme su desktop */
+  text-align: center;
+  margin: 3rem 0;    /* distanza da ciò che c’è sopra e sotto */
+}
+
+/* Immagini */
+.logo-img {
+  width: 20vw;
+  max-width: 190px;
+  height: auto;
+}
+
+/* --- TABLET --- */
+@media (max-width: 1120px) {
+  .logos-container {
+    gap: 2rem;      /* meno spazio tra loghi in verticale */
+    margin: 3rem 0; /* meno spazio complessivo */
+  }
+
+  .logo-img {
+    width: 45vw;      /* un po’ più grandi su mobile */
+    max-width: 160px;
+  }
+}
+/* --- MOBILE --- */
+@media (max-width: 640px) {
+  .logos-container {
+    flex-direction: column;
+    gap: 2rem;      /* meno spazio tra loghi in verticale */
+    margin: 1.5rem 0; /* meno spazio complessivo */
+  }
+
+  .logo-img {
+    width: 45vw;      /* un po’ più grandi su mobile */
+    max-width: 160px;
+  }
+}
+

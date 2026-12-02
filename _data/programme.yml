@@ -1,0 +1,378 @@
+description:
+  title: General Info
+  paragraphs:
+    - paragraph:
+        - line: The Trento to Innsbruck Quantum Information Tour is finally coming back with TIQIT27!
+    - paragraph:
+        - line: The event will focus on Bose-Einstein Condensation, Nanoscience, Quantum Optics and Quantum Information. All lectures will be held in English.
+        - line: Participants will attend lectures on forefront theoretical and experimental research in these fields, delivered by academics and prominent figures in Trento, Bozen-Bolzano and Innsbruck.
+    - paragraph: null
+    - paragraph:
+        - line: You can find the detailed programme below, <b>which is subject to change and will be constantly updated</b>.<br> You can also <a href='https://calendar.google.com/calendar/embed?src=3a83af40c4870a8a6da701b9e1275cebb96b68dbf4aa98960493053a70bffb6f%40group.calendar.google.com&ctz=Europe%2FRome' target='_blank'>add the schedule to your Google Calendar</a>.
+last_update: 24/10/2025
+schedule:
+  - day: Sunday
+    date: 07/02/2027
+    activity:
+      - hour: '16:00'
+        name: Opening Ceremony
+        location:
+          name: IQOQI
+          room: Innsbruck, Technikerstraße 21a, 6020 Innsbruck, Austria
+          tag: iqoqi
+        subactivities:
+          - title: Kick-offevent and welcome reception
+  - day: Monday
+    date: 08/02/2027
+    activity:
+      - hour: '09:00'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+        subactivities:
+          - title: <b>Introduction to Ultracold Quantum Gases</b><br><b><br></b>
+      - hour: '10:00'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '11:00'
+        name: Coffee break
+        location:
+          name: IQOQI 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '11:30'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '12:30'
+        name: Group picture
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '13:00'
+        name: Lunch break
+        location:
+          name: Techcafe, CT TE021a ICT Gebaude, Technikerstraße 21a, 6020 Innsbruck, Austria
+          room: Room TBD
+          tag: ''
+      - hour: '14:00'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '15:00'
+        name: Lab tours
+        location:
+          name: 'Meeting point: Schrödinger Saal'
+          room: Room TBD
+          tag: ''
+        subactivities:
+          - title: University and IQOQI
+      - hour: '19:30'
+        name: Dinner and social night
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+  - day: Tuesday
+    date: 09/02/2027
+    activity:
+      - hour: '09:00'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '10:00'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '11:00'
+        name: Coffee break
+        location:
+          name: IQOQI 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '11:30'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '12:30'
+        name: Lunch break
+        location:
+          name: Techcafe, CT TE021a ICT Gebaude, Technikerstraße 21a, 6020 Innsbruck, Austria
+          room: Room TBD
+          tag: ''
+      - hour: '12:30'
+        name: Atom*Innen Lunch
+        location:
+          name: Techcafe, CT TE021a ICT Gebaude, Technikerstraße 21a, 6020 Innsbruck, Austria
+          room: Room TBD
+          tag: ''
+      - hour: '14:00'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '15:00'
+        name: Lecture
+        location:
+          name: IQOQI Schrödingersaal 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '16:00'
+        name: Poster Session & meeting with UIBK PhD students
+        location:
+          name: IQOQI 3rd Floor
+          room: Room TBD
+          tag: ''
+      - hour: '19:30'
+        name: Dinner and social night
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+  - day: Wednesday
+    date: 10/02/2027
+    activity:
+      - hour: '09:00'
+        name: Train IBK-BZ
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '11:00'
+        name: Visit Microgate facilities
+        location:
+          name: Microgate, Via Waltraud
+          room: Gebert
+          tag: ''
+      - hour: '12:30'
+        name: Lunch break
+        location:
+          name: Microgate, Via Waltraud
+          room: Gebert
+          tag: ''
+      - hour: '14:30'
+        name: Tour of Microgate labs
+        location:
+          name: Microgate, Via Waltraud
+          room: Gebert
+          tag: ''
+      - hour: '18:00'
+        name: train BZ-TN
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '19:30'
+        name: Dinner
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '21:00'
+        name: Social activities
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+        subactivities:
+          - title: It&#39;s a Work in progress!
+  - day: Thursday
+    date: 11/02/2027
+    activity:
+      - hour: '07:00'
+        name: Wake up and breakfast
+        location:
+          name: Ostello Trento
+          room: Giovane Europa, Via Torre Vanga, 11, 38122 Trento TN, Italia
+          tag: ''
+      - hour: '09:00'
+        name: A welcome to Povo
+        location:
+          name: Circoscrizione Povo
+          room: ''
+          tag: ''
+      - hour: '09:30'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: "<b>Atomic physics</b><br><br><b><a href=\"https://webapps.unitn.it/du/en/Persona/PER0119623/Curriculum\" target=\"_blank\">Dr. Gabriele Ferrari</a>,\_<a href=\"https://bec.science.unitn.it/BEC/0_Home.html\" target=\"_blank\">Pitaevskii Center for Bose-Einstein Condensation</a></b>"
+      - hour: '10:15'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: "<b>Quantum gases<br><br><a href=\"https://webapps.unitn.it/du/it/Persona/PER0120868/Curriculum\" target=\"_blank\">Dr. Giacomo Lamporesi</a>,\_<a href=\"https://webapps.unitn.it/du/it/Persona/PER0004739/Curriculum\" target=\"_blank\">Dr. Paolo Giorgini</a>,\_<a href=\"https://bec.science.unitn.it/BEC/0_Home.html\" target=\"_blank\">Pitaevskii Center for Bose-Einstein Condensation</a></b>"
+      - hour: '11:00'
+        name: Coffee break
+        location:
+          name: Circoscrizione Povo
+          room: ''
+          tag: ''
+      - hour: '11:30'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: <b>Introduction to quantum photonics</b><br><br><b><a href="https://webapps.unitn.it/du/en/Persona/PER0212584" target="_blank">prof. Stefano Azzini</a>, <a href="https://nanolab.physics.unitn.it/" target="_blank">NanoLab</a></b>
+      - hour: '12:15'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: <b><b>Introduction to applications of quantum photonics<br></b><br><a href="https://webapps.unitn.it/du/en/Persona/PER0145788" target="_blank">dr. Alessio Baldazzi</a>, <a href="https://nanolab.physics.unitn.it/" target="_blank">NanoLab</a></b>
+      - hour: '13:00'
+        name: Lunch
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '14:30'
+        name: BEC and photonics lab tours
+        location:
+          name: Povo 0
+          room: Department of Physics
+          tag: physunitn
+        subactivities:
+          - title: <br><b>2 BEC Labs and 2 Photonics Labs</b>
+      - hour: '17:30'
+        name: Free time
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '19:30'
+        name: Dinner
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '21:00'
+        name: Social activities
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+        subactivities:
+          - title: It's a Work in progress!
+  - day: Friday
+    date: 12/02/2027
+    activity:
+      - hour: '07:00'
+        name: Wake up and breakfast
+        location:
+          name: Ostello Trento
+          room: Giovane Europa, Via Torre Vanga, 11, 38122 Trento TN, Italia
+          tag: ''
+      - hour: '09:00'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: "<b>Superconductive quantum nanosystems and circuits<br><br><a href=\"https://federica.mantegazzini.physics.unitn.it/\" target=\"_blank\">Dr. Federica Mantegazzini</a>\_-\_<a href=\"https://www.fbk.eu/en/\" target=\"_blank\">Fondazione Bruno Kessler</a><br><u><a href=\"https://webapps.unitn.it/du/it/Persona/PER0230234/Didattica\" target=\"_blank\">Dr. Gianluca Rastelli</a>\_-</u>\_<a href=\"https://bec.science.unitn.it/BEC/0_Home.html\" target=\"_blank\"><u>Pitaevskii Center for Bose-Einstein Condensation</u></a></b>"
+      - hour: '10:15'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: "<b>Quantum optics<br><br><a href=\"https://iacopo.carusotto.physics.unitn.it/\" target=\"_blank\"><u>Dr. Iacopo Carusotto</u></a>,\_<a href=\"https://bec.science.unitn.it/BEC/0_Home.html\" target=\"_blank\"><u>Pitaevskii Center for Bose-Einstein Condensation</u></a></b>"
+      - hour: '11:00'
+        name: Coffee Break
+        location:
+          name: Circoscrizione Povo
+          room: ''
+          tag: ''
+      - hour: '11:30'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: "<b>Quantum computing and quantum simulation<br><br><a href=\"https://hauke-group.physics.unitn.it/\" target=\"_blank\">Hauke group</a>,\_\_<a href=\"https://bec.science.unitn.it/BEC/0_Home.html\" target=\"_blank\"><u>Pitaevskii Center for Bose-Einstein Condensation</u></a><br></b>"
+      - hour: '12:15'
+        name: Plenary lecture
+        location:
+          name: Povo 1
+          room: Room A203
+          tag: physunitn
+        subactivities:
+          - title: <b>Quantum simulation<br><br><a href="https://webapps.unitn.it/du/it/Persona/PER0002992/Curriculum" target="_blank">Dr. Francesco Pederiva</a></b>
+      - hour: '13:00'
+        name: Lunch
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '14:30'
+        name: FBK lab tours
+        location:
+          name: Fondazione Bruno Kessler
+          room: Via Sommarive, 18, 38123 Povo TN, Italia
+          tag: ''
+      - hour: '18:00'
+        name: Closing ceremony
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '19:30'
+        name: Dinner
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+      - hour: '21:00'
+        name: Social activities
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+        subactivities:
+          - title: It&#39;s a Work in progress!
+  - day: Saturday
+    date: 13/02/2027
+    activity:
+      - hour: '07:00'
+        name: Wake up and breakfast
+        location:
+          name: Ostello Trento
+          room: Giovane Europa, Via Torre Vanga, 11, 38122 Trento TN, Italia
+          tag: ''
+      - hour: '09:00'
+        name: Presentation of Master’s Degree and PhD Programmes
+        location:
+          name: TBD
+          room: Room TBD
+          tag: ''
+button1: Download PDF (available soon)
+button2: Add to Google Calendar

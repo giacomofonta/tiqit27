@@ -1,0 +1,56 @@
+title: TIQIT 2027
+descr: The Trento to Innsbruck Quantum Information Tour is an international event organised by AISF Trento, Spettro di Povo and IQOQI in collaboration with the University of Trento, Free University of Bozen-Bolzano and the University of Innsbruck. It's a 1-week school taking place between Trento, Bozen-Bolzano and Innsbruck, focused on the most recent research in quantum sciences.
+
+contact:
+  - name: TIQIT
+    mail: tiqit@ai-sf.it
+    icon: email.png
+  - name: AISF
+    mail: esecutivo@ai-sf.it
+    icon: email.png
+  - name: AISF Trento
+    mail: trento@ai-sf.it
+    icon: email.png
+  - name: Contact person
+    mail: michele.tognoni@ai-sf.it
+    icon: email.png
+
+connect:
+  - name: TIQIT.27
+    url: https://instagram.com/tiqit.27/
+    icon: ig-logo-white.png
+  - name: AISF Trento
+    url: https://instagram.com/aisftrento/
+    icon: ig-logo-white.png
+  - name: AISF
+    url: https://instagram.com/aisf_fisica/
+    icon: ig-logo-white.png
+
+creator:
+  #- name: Elisa Garabello
+  #  mail: elisa.garabello@ai-sf.it
+  #- name: Roberto Ciccarelli
+  #  mail: roberto.ciccarelli@ai-sf.it
+  - name: Giacomo Fontanive
+    link: https://github.com/giacomofonta
+
+images:
+  - link: "img/organizers/spettro.png"
+    url: "https://spettrodipovo.it"
+    shape: "rect"
+  - link: "img/organizers/trento_logo.png"
+    url: "https://ai-sf.it/trento/"
+    shape: "rect"
+  - link: "img/partners/LogoIQOQI.png"
+    url: "https://iqoqi.at/en/"
+    shape: "rect"
+  - link: "img/organizers/aisf_logo.png"
+    url: "https://ai-sf.it/"
+    shape: "rect"
+  - link: "img/organizers/uniinns.png"
+    url: "https://www.uibk.ac.at/en/"
+    shape: "rect"
+
+
+  # - link: "img/organizers/TAUT_logo.png"
+  #   shape: "rect"
