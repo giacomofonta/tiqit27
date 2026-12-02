@@ -11,7 +11,7 @@
         {% for item in site.data.footer.contact %}
           <li>
             <a class="white-text footer-link" href="mailto:{{ item.mail }}">
-              <img src="{{ site.url }}/img/icons/{{ item.icon }}" alt="{{ item.name }} icon" class="footer-icon">
+              <img src="{{ item.icon | prepend: '/img/icons/' | relative_url }}" alt="{{ item.name }} icon" class="footer-icon">
               <span>{{ item.name }}</span>
             </a>
           </li>
@@ -24,7 +24,7 @@
           {% for item in site.data.footer.connect %}
           <li>
             <a class="white-text footer-link" href="{{ item.url }}" target="_blank">
-              <img src="{{ site.url }}/img/icons/{{ item.icon }}" alt="{{ item.name }} icon" class="footer-icon">
+              <img src="{{ item.icon | prepend: '/img/icons/' | relative_url }}" alt="{{ item.name }} icon" class="footer-icon">
               <span>{{ item.name }}</span>
             </a>
           </li>

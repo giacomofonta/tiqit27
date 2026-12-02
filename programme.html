@@ -12,7 +12,7 @@ title: Programme
         </div>
     </div>
     <div class="parallax" style="opacity: 0.5;">
-        <img src="{{site.url}}/img/fotofiga2.jpg" style="width: 100%; height: auto;">
+        <img src="{{ '/img/fotofiga2.jpg' | relative_url }}" style="width: 100%; height: auto;">
     </div>
 </div>
 
@@ -23,7 +23,7 @@ title: Programme
         <div class="tq-schedule__head">
             <h4 id="tq-schedule-title">Schedule</h4>
             <a class="tq-gcal" href="https://calendar.google.com/calendar/embed?src=a516aaf9216e2ea85d45323f63ba5f1342d6d8a93ddb531d23fd029679b1a6a4%40group.calendar.google.com&ctz=Europe%2FRome" target="_blank" rel="noopener">
-                <img src="{{site.url}}/img/icons/google_calendar_logo.png" alt="">
+                <img src="{{'/img/icons/google_calendar_logo.png' | relative_url}}" alt="">
                 {{ site.data.programme_test.button2 | default: "Add to Google Calendar" }}
             </a>
         </div>
@@ -71,7 +71,7 @@ title: Programme
                             {% if loc.tag and loc.tag != "" %}{% assign has_tag = true %}{% endif %}
                             {% if loc.name %}
                                 {% if has_tag %}
-                                    <a class="tq-chip" href="{{ site.url }}/facilities/#{{ loc.tag }}">
+                                    <a class="tq-chip" href="{{ '/facilities/' | relative_url }}#{{loc.tag}}">
                                         <i class="material-icons">room</i>{{ loc.name }}
                                     </a>
                                 {% elsif loc.url %}

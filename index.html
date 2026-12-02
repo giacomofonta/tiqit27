@@ -6,7 +6,7 @@ script: home.js
 
 <div class="slider fullscreen" id="slider-home">
     <div id="banner-description">
-        <img src="{{site.url}}/{{site.data.home.logo}}" id="site-logo">
+        <img src="{{ site.data.home.logo | relative_url }}" id="site-logo">
         <div>{{site.data.home.longname}}</div>
     </div>
     <div id="gradient-nav"></div>
@@ -14,7 +14,7 @@ script: home.js
     <ul class="slides">
      {% for img in site.data.home.slideshow1 %}
       <li>
-        <img src="{{site.url}}/{{img.img}}" alt="{{img.alt}}">
+        <img src="{{ img.img | relative_url }}" alt="{{img.alt}}">
       </li>
       {% endfor%}
     </ul>
@@ -78,7 +78,7 @@ script: home.js
         <div class="col s8 offset-s2">
           <div class="icon-block">
             <div class="center">
-                <a class="cta-btn" href="{{site.url}}/registration">
+                <a class="cta-btn" href="{{ '/registration' | relative_url }}">
                 {{ site.data.home.button }}
                 </a>
             </div>
@@ -96,7 +96,7 @@ script: home.js
       <ul class="slides" style="border-radius: 20px;">
         {% for slide in site.data.home.slideshow2 %}
           <li style="border-radius: 20px;">
-            <img src="{{ site.url }}/{{ slide.img }}" alt="{{ slide.alt }}">
+            <img src="{{ slide.img | relative_url }}" alt="{{ slide.alt }}">
             <div class="caption left-align">
               <h4>{{ slide.title }}</h4>
               <p class="light grey-text text-lighten-3">{{ slide.text }}</p>
@@ -112,7 +112,7 @@ script: home.js
   <div class="logos-container">
     {% for image in site.data.footer.images %}
       <a href="{{ image.url }}" target="_blank" rel="noopener" class="logo-link">
-        <img class="{{ image.shape }} logo-img" src="{{ image.link }}" alt="">
+        <img class="{{ image.shape }} logo-img" src="{{ image.link | relative_url }}" alt="">
       </a>
     {% endfor %}
   </div>
@@ -121,7 +121,7 @@ script: home.js
 <!-- sponsor, animati via scroll -->
 <div class="container" style="width: 70%;">
   <!-- Carosello Sponsor -->
-  <a href="{{ site.url }}/partners/" style="text-decoration: none;">
+  <a href="{{ '/partners/' | relative_url }}" style="text-decoration: none;">
     <section class="sponsors-section">
       <p class="sponsors-text">Thanks to:</p>
       <div class="spacer"></div>
@@ -130,17 +130,17 @@ script: home.js
         <div class="sponsors-track">
           <!-- Primo set -->
             {% for partner in site.data.partners.cards[0].items %}
-            <img src="{{ site.url }}/{{ partner.img }}" alt="{{ partner.title }}">
+            <img src="{{ partner.img | relative_url }}" alt="{{ partner.title }}">
             {% endfor %}
             {% for partner in site.data.partners.cards2[0].items %}
-            <img src="{{ site.url }}/{{ partner.img }}" alt="{{ partner.title }}">
+            <img src="{{ partner.img | relative_url }}" alt="{{ partner.title }}">
             {% endfor %}
           <!-- Second set (duplicato) -->
             {% for partner in site.data.partners.cards[0].items %}
-            <img src="{{ site.url }}/{{ partner.img }}" alt="{{ partner.title }}">
+            <img src="{{ partner.img | relative_url }}" alt="{{ partner.title }}">
             {% endfor %}
             {% for partner in site.data.partners.cards2[0].items %}
-            <img src="{{ site.url }}/{{ partner.img }}" alt="{{ partner.title }}">
+            <img src="{{ partner.img | relative_url }}" alt="{{ partner.title }}">
             {% endfor %}
         </div>
       </div>

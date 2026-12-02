@@ -11,8 +11,7 @@
 </style>
 
 <ul id="nav-mobile" class="sidenav">
-    <li class="logo-item"><a id="mobile-logo-container" href="{{ site.url }}"><object id="front-page-logo" type="image/png" style="margin-top:20px; width:150px" data="{{ site.url }}/img/logo-black.png">Your browser does not support PNG</object></a></li>
-    {% for item in include.nav %}
+    <li class="logo-item"><a id="mobile-logo-container" href="{{ '/' | relative_url }}"><object id="front-page-logo" type="image/png" style="margin-top:20px; width:150px" data="{{ '/img/logo-black.png' | relative_url }}">Your browser does not support PNG</object></a></li>    {% for item in include.nav %}
         {% if item.subitems %}
         <li class="no-padding">
         <ul class="collapsible collapsible-accordion">
@@ -20,9 +19,9 @@
               <a class="collapsible-header">{{ item.text }}</a>
             <div class="collapsible-body">
               <ul>
-                <li><a href="{{ site.url }}/{{ item.url }}">{{ item.text }}</a></li>
+                <li><a href="{{ item.url | relative_url }}">{{ item.text }}</a></li>
             {% for subitem in item.subitems %}
-                <li><a href="{{ site.url }}/{{ subitem.url }}">{{ subitem.text }}</a></li>
+                <li><a href="{{ subitem.url | relative_url }}">{{ subitem.text }}</a></li>
             {% endfor %}
               </ul>
             </div>
@@ -31,10 +30,10 @@
         </li>
         {% else %}
         <li><a
-           {% if item.url contains "http://" %}
+           {% if item.url contains "://" %}
               href="{{ item.url }}" target="_blank"
            {% else %}
-              href="{{ site.url }}/{{ item.url }}"
+              href="{{ item.url | relative_url }}"
            {% endif %}
            >
           {{ item.text }}

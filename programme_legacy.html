@@ -12,7 +12,7 @@ title: Programme (legacy)
         </div>
     </div>
     <div class="parallax" style="opacity: 0.5;">
-        <img src="{{site.url}}/img/fotofiga2.jpg" style="width: 100%; height: auto;">
+        <img src="{{ '/img/fotofiga2.jpg' | relative_url }}" style="width: 100%; height: auto;">
     </div>
 </div>
 
@@ -87,8 +87,8 @@ title: Programme (legacy)
                                                                         <i class="material-icons">room</i>
                                                                     </div>
                                                                     <div class="col s11">
-                                                                    <a class="chip hoverable" href="{{site.url}}/facilities/#{{act.location.tag}}">
-                                                                        <img src="{{site.url}}/{{photo}}" alt="Contact Person">
+                                                                    <a class="chip hoverable" href="{{ '/facilities/' | relative_url }}#{{act.location.tag}}">
+                                                                        <img src="{{ photo | relative_url }}" alt="Contact Person">
                                                                 {{act.location.name}}
                                                                 </a>
                                                                 </div>
@@ -118,8 +118,8 @@ title: Programme (legacy)
                                                             <i class="material-icons">school</i>
                                                         </div>
                                                         <div class="col s11">
-                                                        <a class="chip hoverable" href="{{site.url}}/facilities/#{{act.group}}">
-                                                            <img src="{{site.url}}/{{photo}}" alt="Contact Person">
+                                                        <a class="chip hoverable" href="{{ '/facilities/' | relative_url }}#{{act.group}}">
+                                                            <img src="{{ photo | relative_url }}" alt="Contact Person">
                                                     {{disp}}
                                                     </a>
                                                     </div>
@@ -159,7 +159,7 @@ title: Programme (legacy)
                                             <div class="col s12 m3 l3 right-align">
                                                 {% if act.image %}
                                                     <img
-                                                    src="{{ site.url }}/{{ act.image }}"
+                                                    src="{{ act.image | relative_url }}"
                                                     alt="{{ act.image_alt | default: act.name }}"
                                                     class="responsive-img materialboxed schedule-poster"
                                                     style="border-radius: 16px;"
@@ -188,7 +188,7 @@ title: Programme (legacy)
                         {{ site.data.programme.button1 }}
                     </a> -->
                     <a class="chip custom1 white-text" style="font-size: 18px; display: inline-flex; align-items: center; margin:5px 0px; padding: 40px 30px;" href="https://calendar.google.com/calendar/embed?src=3a83af40c4870a8a6da701b9e1275cebb96b68dbf4aa98960493053a70bffb6f%40group.calendar.google.com&ctz=Europe%2FRome" target='_blank'>
-                    <img src="{{site.url}}/img/icons/google_calendar_logo.png" alt="Google Calendar" style="height: 50px; width: 50px; margin-right: 10px; border-radius: 0;">
+                    <img src="{{ '/img/icons/google_calendar_logo.png' | relative_url }}" alt="Google Calendar" style="height: 50px; width: 50px; margin-right: 10px; border-radius: 0;">
                         {{ site.data.programme.button2 }}
                     </a>
                 </div>

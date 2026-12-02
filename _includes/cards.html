@@ -18,7 +18,7 @@
                     {% endif %}
                     <div class="card sticky-action custom {% if cards.zoom == true %} zoom-image {% endif %}" style="z-index: 10;">
                         <div class="card-image valign-wrapper">
-                            <img src="{{ site.url}}/{{ item.img }}" class="activator">
+                            <img src="{{ item.img | relative_url }}" class="activator">
                         </div>
                         <div class="card-content">
                             {% if item.descr %}

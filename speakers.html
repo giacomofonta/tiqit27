@@ -312,7 +312,7 @@ text-align: justify;
             <section class="speaker-grid">
             {% for speaker in city.speakers %}
                 <div class="speaker-card animate-on-scroll" {% if speaker.tag %} id="{{ speaker.tag }}" {% endif %}>
-                    <img src="{{ site.url }}{{ speaker.img }}" alt="{{ speaker.name }}">
+                    <img src="{{ speaker.img | relative_url }}" alt="{{ speaker.name }}">
                     <h3 class="speaker-name">{{ speaker.name }}</h3>
                     <p class="speaker-area">{{ speaker.area }}</p>
                     <p class="speaker-desc">{{ speaker.desc }}</p>
@@ -328,7 +328,7 @@ text-align: justify;
     <div id="popup-overlay" class="popup-overlay">
         <div class="popup-card">
             <button class="popup-close">
-                <img src="{{ site.url }}/img/icons/close-icon.svg" alt="close" class="close-icon">
+                <img src="{{ '/img/icons/close-icon.svg' | relative_url }}" alt="close" class="close-icon">
             </button>
             <img id="popup-img" src="" alt="">
             <h3 id="popup-name"></h3>

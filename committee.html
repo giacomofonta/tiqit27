@@ -311,7 +311,7 @@ text-align: justify;
         <section class="committee-grid">
         {% for member in site.data.committee.members %}
             <div class="member-card animate-on-scroll" {% if member.tag %} id="{{ member.tag }}" {% endif %}>
-                <img src="{{ site.url }}{{ member.img }}" alt="{{ member.name }}">
+                <img src="{{ member.img | relative_url }}" alt="{{ member.name }}">
                 <h3 class="member-name">{{ member.name }}</h3>
                 <p class="member-area">{{ member.area }}</p>
                 <p class="member-desc">{{ member.desc }}</p>
@@ -326,7 +326,7 @@ text-align: justify;
     <div id="popup-overlay" class="popup-overlay">
         <div class="popup-card">
             <button class="popup-close">
-                <img src="{{ site.url }}/img/icons/close-icon.svg" alt="close" class="close-icon">
+                <img src="{{ '/img/icons/close-icon.svg' | relative_url }}" alt="close" class="close-icon">
             </button>
             <img id="popup-img" src="" alt="">
             <h3 id="popup-name"></h3>

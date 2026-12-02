@@ -1,9 +1,9 @@
 
 <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-2.2.4.js"></script>
-<script src="{{ site.url }}/js/materialize.min.js"></script>
-<script src="{{ site.url }}/js/init.js"></script>
-<script src="{{ site.url }}/js/animateOnScroll.js"></script>
+<script src="{{ '/js/materialize.min.js' | relative_url }}"></script>
+<script src="{{ '/js/init.js' | relative_url }}"></script>
+<script src="{{ '/js/init.js' | relative_url }}"></script>
 {% if page.script %}
-<script src="{{ site.url }}/js/{{page.script}}"></script>
+<script src="{{ page.script | prepend: '/js/' | relative_url }}"></script>
 {% endif %}
-<script src="{{ site.url }}/js/nav-indicator.js"></script>
+<script src="{{/js/nav-indicator.js' | relative_url}}"></script>
