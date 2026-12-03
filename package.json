@@ -1,7 +1,7 @@
 {
   "name": "tiqit",
   "version": "1.0.0",
-  "description": "Official website of the event TIQIT, organized by the Local Committee of Trento of the Italian Association of Physics Students (AISF) and Spettro di Povo, in collaboration with AISF.",
+  "description": "Official website of TIQIT, organized by the Local Committee of Trento of the Italian Association of Physics Students (AISF), Spettro di Povo, and IQOQI.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"

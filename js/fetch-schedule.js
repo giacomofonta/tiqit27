@@ -1,5 +1,5 @@
 // js/fetch-schedule.js
-// Scarica il calendario pubblico (ICS) e genera _data/schedule_test.yml con il programma.
+// Scarica il calendario pubblico (ICS) e genera _data/schedule.yml con il programma.
 // Nessuna API key, nessun account: serve solo che il calendario sia pubblico.
 
 const fs = require('fs');
@@ -13,7 +13,7 @@ const CALENDAR_ID = 'a516aaf9216e2ea85d45323f63ba5f1342d6d8a93ddb531d23fd029679b
 
 // Se preferisci usare un altro link ICS (es. quello segreto), non scriverlo qui: `ICS_URL=... node js/fetch-schedule.js`
 const ICS_URL = process.env.ICS_URL || `https://calendar.google.com/calendar/ical/${encodeURIComponent(CALENDAR_ID)}/public/basic.ics`;
-const DATA_FILE = '_data/schedule_test.yml';   // file generato: contiene solo il programma (il testo introduttivo sta in programme_test.yml, a mano)
+const DATA_FILE = '_data/schedule.yml';   // file generato: contiene solo il programma (il testo introduttivo sta in programme_intro.yml, a mano)
 
 const TZ = 'Europe/Rome';          // orari sempre in ora italiana, qualunque sia il fuso del computer
 const WEEK_FROM = '2027-02-07';    // domenica

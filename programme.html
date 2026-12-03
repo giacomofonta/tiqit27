@@ -17,20 +17,20 @@ title: Programme
 </div>
 
 <div class="container">
-    {% include description.html data=site.data.programme_test %}
+    {% include description.html data=site.data.programme_intro %}
 
     <section class="tq-schedule" id="schedule" aria-labelledby="tq-schedule-title">
         <div class="tq-schedule__head">
             <h4 id="tq-schedule-title">Schedule</h4>
             <a class="tq-gcal" href="https://calendar.google.com/calendar/embed?src=a516aaf9216e2ea85d45323f63ba5f1342d6d8a93ddb531d23fd029679b1a6a4%40group.calendar.google.com&ctz=Europe%2FRome" target="_blank" rel="noopener">
                 <img src="{{'/img/icons/google_calendar_logo.png' | relative_url}}" alt="">
-                {{ site.data.programme_test.button2 | default: "Add to Google Calendar" }}
+                {{ site.data.programme_intro.button2 | default: "Add to Google Calendar" }}
             </a>
         </div>
 
         <!-- Selettore dei giorni -->
         <div class="tq-days" role="tablist" aria-label="Days">
-            {% for d in site.data.schedule_test.schedule %}
+            {% for d in site.data.schedule.schedule %}
             <button type="button" class="tq-day{% if d.activity.size == 0 %} is-empty{% endif %}" role="tab"
                     id="tab-{{ d.iso }}" data-day="{{ d.iso }}" aria-controls="day-{{ d.iso }}" aria-selected="false">
                 <span class="tq-day__wd">{{ d.short }}</span>
@@ -40,7 +40,7 @@ title: Programme
         </div>
 
         <!-- Un pannello per giorno (senza JS vengono mostrati tutti uno sotto l'altro) -->
-        {% for d in site.data.schedule_test.schedule %}
+        {% for d in site.data.schedule.schedule %}
         <div class="tq-panel" id="day-{{ d.iso }}" role="tabpanel" aria-labelledby="tab-{{ d.iso }}">
             <h5 class="tq-panel__title">{{ d.day }} {{ d.num }} {{ d.month }}</h5>
 
@@ -104,13 +104,13 @@ title: Programme
         </div>
         {% endfor %}
 
-        {% if site.data.schedule_test.last_update %}
-        <p class="tq-updated">Last updated {{ site.data.schedule_test.last_update }}</p>
+        {% if site.data.schedule.last_update %}
+        <p class="tq-updated">Last updated {{ site.data.schedule.last_update }}</p>
         {% endif %}
     </section>
 
-    {% if site.data.programme_test.sections %}
-        {% include sections.html data=site.data.programme_test %}
+    {% if site.data.programme_intro.sections %}
+        {% include sections.html data=site.data.programme_intro %}
     {% endif %}
 </div>
 

@@ -1,24 +1,62 @@
+@use "sass:color";
+
 // TIQIT schedule: tutte le classi hanno prefisso tq- per non confliggere con Materialize.
 // Importa questo file in fondo alla lista di @import del tuo stylesheet principale.
+// (@use deve restare in cima al file, prima di qualsiasi altra regola.)
+
+/* =====================================================================
+   COLORI: cambia solo questi tre e tutto il resto si adatta
+   ===================================================================== */
+$tq-green: #1b5e20 !default;   // colore principale
+$tq-lilac: #7e57c2 !default;   // accento (link, evento in corso, eventi sociali)
+$tq-ink:   #1f2a20 !default;   // testo
+
+// Schiarisce mescolando col bianco: tq-tint($c, 90%) = 90% bianco, 10% colore
+@function tq-tint($color, $amount) {
+    @return color.mix(#fff, $color, $amount);
+}
+// Scurisce mescolando col nero
+@function tq-shade($color, $amount) {
+    @return color.mix(#000, $color, $amount);
+}
+
+// Tonalità derivate (ritocca le percentuali se vuoi più o meno contrasto)
+$tq-green-mid:  color.scale($tq-green, $lightness: 20%, $saturation: -20%);
+$tq-green-soft: tq-tint($tq-green, 90%);
+$tq-green-pale: tq-tint($tq-green, 95%);       // pause e pasti
+$tq-green-dot:  tq-tint($tq-green-mid, 50%);   // puntino di pause e pasti
+$tq-green-text: tq-tint($tq-green, 80%);       // testo chiaro su verde scuro
+$tq-line:       tq-tint($tq-green-mid, 75%);   // bordi e filo della timeline
+$tq-muted:      tq-tint($tq-ink, 30%);
+$tq-lilac-soft:  tq-tint($tq-lilac, 88%);
+$tq-lilac-hover: tq-tint($tq-lilac, 80%);
 
 .tq-schedule {
-    --tq-green: #1b5e20;
-    --tq-green-mid: #388e3c;
-    --tq-green-soft: #e8f5e9;
-    --tq-lilac: #7e57c2;
-    --tq-lilac-soft: #ede7f6;
-    --tq-ink: #1f2a20;
-    --tq-muted: #64705f;
-     --tq-line: #c4e3be;
-        // --tq-line: #dbe5d9;
+    --tq-green: #{$tq-green};
+    --tq-green-mid: #{$tq-green-mid};
+    --tq-green-soft: #{$tq-green-soft};
+    --tq-green-pale: #{$tq-green-pale};
+    --tq-green-dot: #{$tq-green-dot};
+    --tq-green-text: #{$tq-green-text};
+    --tq-lilac: #{$tq-lilac};
+    --tq-lilac-soft: #{$tq-lilac-soft};
+    --tq-lilac-hover: #{$tq-lilac-hover};
+    --tq-ink: #{$tq-ink};
+    --tq-muted: #{$tq-muted};
+    --tq-line: #{$tq-line};
+    --tq-white: #fff;
+    --tq-shadow: #{color.change($tq-green, $alpha: .12)};
+    --tq-shadow-card: #{color.change($tq-green, $alpha: .08)};
+    --tq-ring: #{color.change($tq-lilac, $alpha: .25)};
+
     --tq-sticky-top: 0px; /* se la navbar è fissa, metti qui la sua altezza */
     --tq-link-decoration: none; /* link nelle descrizioni: `none` = senza sottolineatura, `underline` = con */
 
     margin: 40px 0;
     padding: 28px;
-    background: #fff;
+    background: var(--tq-white);
     border-radius: 28px;
-    box-shadow: 0 6px 30px rgba(27, 94, 32, 0.12);
+    box-shadow: 0 6px 30px var(--tq-shadow);
     color: var(--tq-ink);
 }
 
@@ -44,7 +82,7 @@
     font-weight: 500;
     text-decoration: none;
 }
-.tq-gcal:hover { background: #e1d8f3; }
+.tq-gcal:hover { background: var(--tq-lilac-hover); }
 .tq-gcal img { height: 26px; width: 26px; border-radius: 0; }
 
 /* ---------- Selettore giorni ---------- */
@@ -53,7 +91,7 @@
     grid-template-columns: repeat(7, 1fr);
     gap: 8px;
     padding: 8px 0;
-    background: #fff;
+    background: var(--tq-white);
 }
 .tq-day {
     display: flex;
@@ -63,7 +101,7 @@
     padding: 10px 4px;
     border: 1px solid var(--tq-line);
     border-radius: 18px;
-    background: #fff;
+    background: var(--tq-white);
     color: var(--tq-ink);
     font: inherit;
     cursor: pointer;
@@ -74,12 +112,12 @@
 .tq-day__wd { font-size: .8rem; color: var(--tq-muted); }
 .tq-day__num { font-size: 1.5rem; font-weight: 600; line-height: 1.1; }
 .tq-day.is-empty { opacity: .55; }
-.tq-day.is-active { background: var(--tq-green); border-color: var(--tq-green); color: #fff; opacity: 1; }
-.tq-day.is-active .tq-day__wd { color: #c8e6c9; }
+.tq-day.is-active { background: var(--tq-green); border-color: var(--tq-green); color: var(--tq-white); opacity: 1; }
+.tq-day.is-active .tq-day__wd { color: var(--tq-green-text); }
 
 /* ---------- Correzione per Materialize ----------
    Materialize colora di turchese ogni <button> con focus: qui lo annulliamo. */
-.tq-day:focus { outline: none; background: #fff; }
+.tq-day:focus { outline: none; background: var(--tq-white); }
 .tq-day:focus-visible { outline: 3px solid var(--tq-lilac); outline-offset: 2px; }
 .tq-day.is-active:focus { background: var(--tq-green); }
 
@@ -160,9 +198,8 @@
     width: var(--tq-dot); height: var(--tq-dot);
     border-radius: 50%;
     background: var(--tq-green-mid);
-    box-shadow: 0 0 0 3px #fff;
+    box-shadow: 0 0 0 3px var(--tq-white);
 }
-
 
 .tq-card__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .tq-card__name { font-weight: 600; font-size: 1.05rem; }
@@ -186,7 +223,7 @@
     display: inline-flex; align-items: center; gap: 4px;
     padding: 3px 12px 3px 8px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--tq-white);
     border: 1px solid var(--tq-line);
     color: var(--tq-green);
     font-size: .875rem;
@@ -200,28 +237,28 @@ a.tq-chip:hover { border-color: var(--tq-green-mid); }
 
 /* ---------- Varianti per tipo ---------- */
 /* Talk: la scheda protagonista, bianca con bordo verde */
-.tq-event--talk .tq-card { background: #fff; border: 1px solid var(--tq-green-mid); box-shadow: 0 2px 10px rgba(27,94,32,.08); }
+.tq-event--talk .tq-card { background: var(--tq-white); border: 1px solid var(--tq-green-mid); box-shadow: 0 2px 10px var(--tq-shadow-card); }
 
 /* Pause e pasti: compatte e discrete (card più bassa: il puntino sale) */
 .tq-event--break,
 .tq-event--meal { --tq-dot-y: 22px; }
 .tq-event--break .tq-card,
-.tq-event--meal .tq-card { padding: 12px 16px; background: #f1f6f0; }
+.tq-event--meal .tq-card { padding: 12px 16px; background: var(--tq-green-pale); }
 .tq-event--break .tq-card__name,
 .tq-event--meal .tq-card__name { font-weight: 400; color: var(--tq-ink); }
 .tq-event--break .tq-card::before,
-.tq-event--meal .tq-card::before { background: #a5c8a8; }
+.tq-event--meal .tq-card::before { background: var(--tq-green-dot); }
 
 /* Eventi sociali: lilla */
 .tq-event--social .tq-card { background: var(--tq-lilac-soft); }
 .tq-event--social .tq-card::before { background: var(--tq-lilac); }
 
 /* ---------- Stato: evento in corso ---------- */
-.tq-event.is-now .tq-card { border-color: var(--tq-lilac); box-shadow: 0 0 0 3px rgba(126,87,194,.25); }
+.tq-event.is-now .tq-card { border-color: var(--tq-lilac); box-shadow: 0 0 0 3px var(--tq-ring); }
 .tq-event.is-now .tq-card::before { background: var(--tq-lilac); }
 .tq-now {
     padding: 2px 10px; border-radius: 999px;
-    background: var(--tq-lilac); color: #fff; font-size: .75rem; font-weight: 600;
+    background: var(--tq-lilac); color: var(--tq-white); font-size: .75rem; font-weight: 600;
 }
 .tq-now[hidden] { display: none; }
 
