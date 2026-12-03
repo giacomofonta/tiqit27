@@ -24,8 +24,9 @@ const WEEK_TO = '2027-02-13';      // sabato
 // Tag delle location note -> pulsante verso /facilities/#tag (adatta i tag alle tue card)
 const LOCATION_TAGS = [
     [/iqoqi/i, 'iqoqi'],
-    [/povo/i, 'physunitn'],
     [/\bfbk\b|fondazione/i, 'fbk'],
+    [/povo/i, 'physunitn'],
+    [/microgate/i, 'microgate'],
     [/youth hostel innsbruck|hostel innsbruck|jugendherberge innsbruck/i, 'hostel_innsbruck'],
     [/ostello.*trento|hostel.*trento|trento.*(ostello|hostel)/i, 'hosteltrento'],
 ];
